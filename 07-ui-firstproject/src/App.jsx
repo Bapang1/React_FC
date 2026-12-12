@@ -1,4 +1,5 @@
 import React from 'react'
+import 'remixicon/fonts/remixicon.css';
 import Section1 from './components/Section1/Section1'
 import Section2 from './components/Section2/Section2'
 
