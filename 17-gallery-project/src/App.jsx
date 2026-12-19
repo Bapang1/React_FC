@@ -20,7 +20,7 @@ const App = () => {
 
   useEffect(() => {
     getData()
-  }, [page])
+  }, )
 
   return (
     <div className='min-h-screen bg-black p-5 text-white'>
@@ -66,7 +66,7 @@ const App = () => {
         >
           Prev
         </button>
-
+            
         <button
           onClick={() => setPage(page + 1)}
           className='bg-yellow-500 text-black text-2xl font-bold px-8 py-4 rounded-lg active:scale-95'
